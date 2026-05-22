@@ -1,0 +1,42 @@
+{
+  "name": "vu-empire-genie",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "webpack --watch --mode development",
+    "build": "webpack --mode production",
+    "build:obfuscated": "webpack --mode production --env obfuscate",
+    "package": "npm run build && node scripts/package.js",
+    "package:secure": "npm run build:obfuscated && node scripts/package.js",
+    "dev:pro": "concurrently \"npm run dev\" \"npm run watch:reload\"",
+    "watch:reload": "node scripts/reload.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.3",
+    "@types/chrome": "^0.1.40",
+    "archiver": "^7.0.1",
+    "babel-loader": "^10.1.1",
+    "chokidar": "^5.0.0",
+    "clean-webpack-plugin": "^4.0.0",
+    "concurrently": "^9.2.1",
+    "copy-webpack-plugin": "^14.0.0",
+    "css-loader": "^7.1.4",
+    "dotenv-webpack": "^9.0.0",
+    "file-loader": "^6.2.0",
+    "glob": "^13.0.6",
+    "html-webpack-plugin": "^5.6.7",
+    "style-loader": "^4.0.0",
+    "terser-webpack-plugin": "^5.5.0",
+    "ts-loader": "^9.5.7",
+    "typescript": "^6.0.3",
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2",
+    "webpack-dev-server": "^5.2.3",
+    "webpack-obfuscator": "^3.6.1",
+    "zip-webpack-plugin": "^4.0.3"
+  }
+}
